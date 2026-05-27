@@ -1,0 +1,190 @@
+================================================================================
+CMOS FUNDAMENTALS - COMPLETE PRESENTATION COLLECTION
+================================================================================
+
+📚 ALL 19 CHAPTERS - COMPREHENSIVE LEARNING MATERIALS
+
+REPOSITORY: https://github.com/Ravi0908/vlsi_visdom
+BRANCH: feature/cmos-fundamentals-presentations
+
+================================================================================
+PRESENTATION FILES (Click to download)
+================================================================================
+
+PART I: FUNDAMENTALS (Chapters 1-4)
+------------------------------------
+📄 Chapter01_Introduction_to_Analog_Design.pptx
+   • Course overview, design challenges, performance metrics
+   • 15 slides | 42KB
+
+📄 Chapter02_Basic_MOS_Device_Physics.pptx
+   • MOS structure, threshold voltage, I-V characteristics
+   • 24 slides | 51KB
+
+📄 Chapter03_Single_Stage_Amplifiers.pptx
+   • CS, CG, CD configurations, cascode amplifiers
+   • 26 slides | 53KB
+
+📄 Chapter04_Differential_Amplifiers.pptx
+   • Differential pairs, CMRR, offset voltage
+   • 25 slides | 52KB
+
+
+PART II: BUILDING BLOCKS (Chapters 5-7)
+-----------------------------------------
+📄 Chapter05_Passive_and_Active_Current_Mirrors.pptx
+   • Current mirrors, cascode mirrors, matching
+   • 15 slides | 43KB
+
+📄 Chapter06_Frequency_Response.pptx
+   • Poles, zeros, Miller effect, bandwidth
+   • 16 slides | 44KB
+
+📄 Chapter07_Noise_Analysis.pptx
+   • Thermal, flicker noise, SNR, noise optimization
+   • 17 slides | 45KB
+
+
+PART III: ADVANCED CIRCUITS (Chapters 8-11)
+---------------------------------------------
+📄 Chapter08_Feedback_and_Stability.pptx
+   • Negative feedback, phase margin, compensation
+   • 21 slides | 49KB
+
+📄 Chapter09_Operational_Amplifiers.pptx
+   • Two-stage op-amps, folded cascode, specs
+   • 22 slides | 49KB
+
+📄 Chapter10_Comparators_and_Data_Converters.pptx
+   • Comparators, ADC/DAC architectures
+   • 21 slides | 48KB
+
+📄 Chapter11_Filters_and_Tuned_Amplifiers.pptx
+   • Active filters, Gm-C, switched-capacitor
+   • 20 slides | 47KB
+
+
+PART IV: SYSTEMS (Chapters 12-15)
+-----------------------------------
+📄 Chapter12_Oscillators.pptx
+   • Ring, LC, crystal oscillators, phase noise
+   • 10 slides | 38KB
+
+📄 Chapter13_Phase-Locked_Loops.pptx
+   • PLL architecture, VCO, phase detectors
+   • 10 slides | 38KB
+
+📄 Chapter14_Output_Stages_and_Power_Amplifiers.pptx
+   • Class A/B/C, push-pull, efficiency
+   • 10 slides | 38KB
+
+📄 Chapter15_Analog_Integrated_Circuit_Design.pptx
+   • Layout, matching, parasitics, testing
+   • 10 slides | 37KB
+
+
+PART V: SPECIALIZED TOPICS (Chapters 16-19)
+---------------------------------------------
+📄 Chapter16_Sample_and_Hold_Circuits.pptx
+   • S/H operation, acquisition time, droop
+   • 10 slides | 38KB
+
+📄 Chapter17_Switched-Capacitor_Circuits.pptx
+   • SC filters, integrators, noise
+   • 10 slides | 38KB
+
+📄 Chapter18_Bandgap_References.pptx
+   • Voltage references, PTAT, temperature compensation
+   • 10 slides | 38KB
+
+📄 Chapter19_Advanced_Topics_and_Design_Examples.pptx
+   • Low-power, high-speed, RF design, trends
+   • 10 slides | 38KB
+
+
+================================================================================
+DOCUMENTATION FILES
+================================================================================
+
+📖 README.md
+   Complete guide to all presentations, learning paths, usage
+
+📋 SUMMARY.md
+   Project completion summary, statistics, deliverables
+
+📑 INDEX.txt
+   This file - Quick reference index
+
+
+================================================================================
+STATISTICS
+================================================================================
+
+Total Presentations:     19
+Total Slides:           ~290
+Total Size:             ~810 KB
+Coverage:               Complete analog CMOS design curriculum
+Format:                 PowerPoint (.pptx)
+
+
+================================================================================
+HOW TO USE
+================================================================================
+
+1. DOWNLOAD
+   - Clone repository: git clone https://github.com/Ravi0908/vlsi_visdom.git
+   - Switch to branch: git checkout feature/cmos-fundamentals-presentations
+   - Or download ZIP from GitHub
+
+2. OPEN
+   - Open any .pptx file with PowerPoint, LibreOffice, or Google Slides
+   - Files are compatible with all major presentation software
+
+3. LEARN
+   - Follow chapters sequentially for complete understanding
+   - Jump to specific topics as needed
+   - Use as reference during design work
+
+4. CUSTOMIZE
+   - Edit slides for your specific needs
+   - Add examples, exercises, or diagrams
+   - Share with students or team
+
+
+================================================================================
+RECOMMENDED LEARNING PATH
+================================================================================
+
+🎓 BEGINNER (Start Here)
+   → Chapter 1, 2, 3
+
+🎓 INTERMEDIATE
+   → Chapters 4, 5, 6, 7
+
+🎓 ADVANCED
+   → Chapters 8, 9, 10, 11
+
+🎓 SYSTEMS & APPLICATIONS
+   → Chapters 12, 13, 14, 15
+
+🎓 SPECIALIZED TOPICS
+   → Chapters 16, 17, 18, 19
+
+
+================================================================================
+QUICK ACCESS LINKS
+================================================================================
+
+Repository:   https://github.com/Ravi0908/vlsi_visdom
+Branch:       feature/cmos-fundamentals-presentations
+Files:        https://github.com/Ravi0908/vlsi_visdom/tree/feature/cmos-fundamentals-presentations
+
+
+================================================================================
+PROJECT STATUS: ✅ COMPLETE
+================================================================================
+
+All 19 comprehensive presentations created successfully!
+Ready for immediate use in learning, teaching, and reference.
+
+Generated: May 27, 2026
